@@ -7,6 +7,8 @@ import {
 } from "@/lib/db";
 import { checkLocation } from "@/lib/locationCheck";
 
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   const pins = await listActivePins();
   return NextResponse.json({ pins });

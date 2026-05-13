@@ -8,6 +8,8 @@ import {
   updatePin,
 } from "@/lib/db";
 
+export const dynamic = "force-dynamic";
+
 const DURATION_SET = new Set<number>(ALLOWED_DURATIONS as readonly number[]);
 const SIZE_SET = new Set<string>(ALLOWED_SIZES as readonly string[]);
 const MAX_FUTURE_MS = 7 * 24 * 60 * 60 * 1000;

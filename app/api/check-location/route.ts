@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { checkLocation } from "@/lib/locationCheck";
 
+export const dynamic = "force-dynamic";
+
 export async function GET(req: Request) {
   const url = new URL(req.url);
   const lat = Number(url.searchParams.get("lat"));
