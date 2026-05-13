@@ -1,7 +1,9 @@
 "use client";
 
+export const dynamic = "force-dynamic";
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import dynamic from "next/dynamic";
+import nextDynamic from "next/dynamic";
 import AuthBar from "./components/AuthBar";
 import MatchesList from "./components/MatchesList";
 import PinForm from "./components/PinForm";
@@ -14,7 +16,7 @@ import type { LatLng } from "@/lib/distance";
 import type { Pitch } from "@/lib/pitches";
 import type { Bbox } from "./components/MapView";
 
-const MapView = dynamic(() => import("./components/MapView"), { ssr: false });
+const MapView = nextDynamic(() => import("./components/MapView"), { ssr: false });
 
 const DEFAULT_CENTER: [number, number] = [52.520008, 13.404954]; // Berlin
 

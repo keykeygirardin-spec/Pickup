@@ -7,3 +7,5 @@ out
 data/*.json
 !data/.gitkeep
 .DS_Store
+
+.vercel
