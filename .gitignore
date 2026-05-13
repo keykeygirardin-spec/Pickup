@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+*.log
+*.tsbuildinfo
+.env*.local
+data/*.json
+!data/.gitkeep
+.DS_Store
